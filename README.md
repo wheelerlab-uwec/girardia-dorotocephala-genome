@@ -1,4 +1,4 @@
-# Planaria-Genome-Project
+# girardia-dorotocephala-genome
 Genome assembly and annotation of the planarian *Girardia dorotocephala* (clonal line MA-C2), from Oxford Nanopore reads, with RNA-seq evidence for gene prediction.
 
 1 million subsampled reads can be found at `/data/groups/wheelenj/sequencing/20250916_M009242/planaria_test_subset.fastq.gz`

@@ -167,7 +167,7 @@ The project is registered at NCBI as BioProject PRJNA1545025, and the sequenced 
 
 ## Code availability
 
-The workflow (Snakemake rules, scripts, configuration and environment files) is at https://github.com/wheelerlab-uwec/Planaria-Genome-Project.
+The workflow (Snakemake rules, scripts, configuration and environment files) is at https://github.com/wheelerlab-uwec/girardia-dorotocephala-genome.
 
 ## References
 

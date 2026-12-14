@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this workflow, please cite it as below."
-title: "Planaria-Genome-Project: assembly and annotation workflow for the Girardia dorotocephala MA-C2 genome"
+title: "girardia-dorotocephala-genome: assembly and annotation workflow for the Girardia dorotocephala MA-C2 genome"
 type: software
 authors:
   - family-names: Wheeler
@@ -12,7 +12,7 @@ authors:
     affiliation: University of Wisconsin-Eau Claire
     orcid: "https://orcid.org/0009-0009-6979-1334"
 license: MIT
-repository-code: "https://github.com/wheelerlab-uwec/Planaria-Genome-Project"
+repository-code: "https://github.com/wheelerlab-uwec/girardia-dorotocephala-genome"
 keywords:
   - planarian
   - Girardia dorotocephala
