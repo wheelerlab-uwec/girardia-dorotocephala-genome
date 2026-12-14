@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "girardia-dorotocephala-genome: assembly and annotation workflow for the Girardia dorotocephala MA-C2 genome"
+type: software
+authors:
+  - family-names: Wheeler
+    given-names: Nicolas J.
+    affiliation: University of Wisconsin-Eau Claire
+    orcid: "https://orcid.org/0000-0002-5909-4190"
+  - family-names: Willett
+    given-names: Sophie
+    affiliation: University of Wisconsin-Eau Claire
+    orcid: "https://orcid.org/0009-0009-6979-1334"
+license: MIT
+repository-code: "https://github.com/wheelerlab-uwec/girardia-dorotocephala-genome"
+keywords:
+  - planarian
+  - Girardia dorotocephala
+  - genome assembly
+  - Oxford Nanopore
+  - Snakemake

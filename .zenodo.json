@@ -1,0 +1,14 @@
+{
+  "title": "girardia-dorotocephala-genome: assembly and annotation workflow for the Girardia dorotocephala MA-C2 genome",
+  "upload_type": "software",
+  "description": "Snakemake workflow, scripts and environment files used to assemble and annotate the genome of the freshwater planarian Girardia dorotocephala (asexual clonal line MA-C2) from Oxford Nanopore reads: read filtering, Flye assembly, Racon/Medaka polishing, purge_dups, NCBI FCS screening, mitochondrial genome assembly and annotation, repeat masking, BRAKER3 gene prediction, functional annotation, tRNA prediction, NCBI submission files and validation. Data: NCBI BioProject PRJNA1545025.",
+  "creators": [
+    {"name": "Wheeler, Nicolas J.", "affiliation": "University of Wisconsin-Eau Claire", "orcid": "0000-0002-5909-4190"},
+    {"name": "Willett, Sophie", "affiliation": "University of Wisconsin-Eau Claire", "orcid": "0009-0009-6979-1334"}
+  ],
+  "license": "MIT",
+  "keywords": ["planarian", "Girardia dorotocephala", "genome assembly", "genome annotation", "Oxford Nanopore", "Snakemake"],
+  "related_identifiers": [
+    {"identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1545025", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

@@ -1,4 +1,4 @@
-# Planaria-Genome-Project
+# girardia-dorotocephala-genome
 Genome assembly and annotation of the planarian *Girardia dorotocephala* (clonal line MA-C2), from Oxford Nanopore reads, with RNA-seq evidence for gene prediction.
 
 1 million subsampled reads can be found at `/data/groups/wheelenj/sequencing/20250916_M009242/planaria_test_subset.fastq.gz`
@@ -53,7 +53,13 @@ The workflow runs it from `./racon/build/bin/racon`.
 ## NCBI
 BioProject **PRJNA1545025**, BioSample **SAMN64250158**, locus_tag prefix **ADAYWY**. Genome assembly: WGS **JCFHDI000000000** (this version JCFHDI010000000), with annotation. Mitochondrial genome: GenBank **QB207629**. Raw reads: SRA **SRR41252593** (3 files). All records are private until 2027-10-16 or publication. Submission steps: [ncbi_submission/README.md](ncbi_submission/README.md).
 
-Full methods: [METHODS.md](METHODS.md). One-off ploidy check: `ploidy_check/`.
+Full methods: [METHODS.md](METHODS.md).
+
+## One-off checks (outside the workflow)
+- `polish_test/`: Dorado polish (model matched to sup@v4.3.0) vs Medaka on the 1,337 contigs carrying BUSCO hits; both gave C 68.3% (metazoa_odb10, genome mode).
+- `smed_baseline/`: BUSCO on the two *S. mediterranea* assemblies, run the same way as ours.
+- `ploidy_check/`: exploratory allele-frequency check (inconclusive).
+- `exploratory/`: 2025 notebook and QC from before the workflow (not used for results).
 
 ## License
 Code is released under the MIT License ([LICENSE](LICENSE)).
