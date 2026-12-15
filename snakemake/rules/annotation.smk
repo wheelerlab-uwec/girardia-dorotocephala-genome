@@ -52,7 +52,7 @@ rule repeatmodeler:
 
 
 rule repeatmasker:
-    # Soft-mask with the species library; keep alignments for the landscape
+    # Soft-mask with the species library (-a also writes the alignments)
     input:
         genome = f"{ANN}/genome/genome.fa",
         lib = f"{ANN}/repeats/repeatmodeler/Gdor-families.fa"
@@ -75,29 +75,6 @@ rule repeatmasker:
         """
         RepeatMasker -pa {params.parallel} -lib {input.lib} -xsmall -gff -a \
                      -dir {params.outdir} {input.genome} > {log} 2>&1
-        """
-
-
-rule repeat_landscape:
-    # Kimura divergence summary and landscape plot (HTML). The bioconda
-    # wrappers for these scripts cannot find RepeatMaskerConfig.pm, so
-    # RepeatMasker's share directory is added to PERL5LIB.
-    input:
-        align = f"{ANN}/repeats/genome.fa.align",
-        fai = f"{ANN}/genome/genome.fa.fai"
-    output:
-        divsum = f"{ANN}/repeats/genome.divsum",
-        html = f"{ANN}/repeats/repeat_landscape.html"
-    resources:
-        mem_mb = 32000
-    log:
-        "logs/repeat_landscape/run.log"
-    shell:
-        """
-        export PERL5LIB="$(dirname $(readlink -f $(which RepeatMasker)))${{PERL5LIB:+:$PERL5LIB}}"
-        calcDivergenceFromAlign.pl -s {output.divsum} {input.align} > {log} 2>&1
-        size=$(awk '{{s+=$2}} END{{print s}}' {input.fai})
-        createRepeatLandscape.pl -div {output.divsum} -g $size > {output.html} 2>> {log}
         """
 
 
