@@ -1,4 +1,6 @@
 # girardia-dorotocephala-genome
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25248944.svg)](https://doi.org/10.5281/zenodo.25248944)
+
 Genome assembly and annotation of the planarian *Girardia dorotocephala* (clonal line MA-C2), from Oxford Nanopore reads, with RNA-seq evidence for gene prediction.
 
 1 million subsampled reads can be found at `/data/groups/wheelenj/sequencing/20250916_M009242/planaria_test_subset.fastq.gz`
@@ -59,6 +61,9 @@ Full methods: [METHODS.md](METHODS.md).
 - `polish_test/`: Dorado polish (model matched to sup@v4.3.0) vs Medaka on the 1,337 contigs carrying BUSCO hits; both gave C 68.3% (metazoa_odb10, genome mode).
 - `smed_baseline/`: BUSCO on the two *S. mediterranea* assemblies, run the same way as ours.
 - `exploratory/`: 2025 notebook, read-handling scripts and QC from before the workflow, and an inconclusive allele-frequency ploidy check (`exploratory/ploidy_check/`); none used for results.
+
+## Citation
+Archived on Zenodo. Version used in the paper: v1.0.0, https://doi.org/10.5281/zenodo.25248945 (all versions: https://doi.org/10.5281/zenodo.25248944). See also [CITATION.cff](CITATION.cff).
 
 ## License
 Code is released under the MIT License ([LICENSE](LICENSE)).

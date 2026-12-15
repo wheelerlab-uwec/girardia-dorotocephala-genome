@@ -12,6 +12,11 @@ authors:
     affiliation: University of Wisconsin-Eau Claire
     orcid: "https://orcid.org/0009-0009-6979-1334"
 license: MIT
+doi: "10.5281/zenodo.25248944"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25248945"
+    description: "Version v1.0.0 (used in the GigaByte Data Release)"
 repository-code: "https://github.com/wheelerlab-uwec/girardia-dorotocephala-genome"
 keywords:
   - planarian
