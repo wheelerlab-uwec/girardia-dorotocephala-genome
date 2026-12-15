@@ -1,6 +1,5 @@
 trimmed_reads.fastq.gz
 tools/
-p�ar�U
 busco_downloads/lineages/*
 claude_convos.ipynb
 test_assembly/medaka_polish/*
@@ -23,11 +22,11 @@ snakemake/taxdump.tar.gz
 # stray outputs
 /-/
 snakemake/gpu-stats-*.out
-ploidy_check/sites/
-ploidy_check/*.out
-ploidy_check/*.tsv
-ploidy_check/*.txt
-ploidy_check/*.png
+exploratory/ploidy_check/sites/
+exploratory/ploidy_check/*.out
+exploratory/ploidy_check/*.tsv
+exploratory/ploidy_check/*.txt
+exploratory/ploidy_check/*.png
 
 # One-off Dorado vs Medaka polish comparison: keep scripts only
 polish_test/*
@@ -48,3 +47,6 @@ ncbi_submission/screen/results/
 ncbi_submission/genome/*.fsa
 ncbi_submission/genome/*.fasta
 ncbi_submission/genome/*.gz
+
+# Racon 1.5.0 built from source (see README)
+racon/

@@ -38,7 +38,7 @@ Databases (OrthoDB, OMA, eggNOG, InterProScan, Swiss-Prot names, `table2asn`) ar
 
 ### Install racon
 `mamba install gtest`
-`git clone https://github.com/lbcb-sci/racon && cd racon && mkdir build && cd build`
+`git clone https://github.com/lbcb-sci/racon && cd racon && git checkout 1.5.0 && mkdir build && cd build`
 `cmake -DCMAKE_BUILD_TYPE=Release .. && make`
 
 The workflow runs it from `./racon/build/bin/racon`.
@@ -58,8 +58,7 @@ Full methods: [METHODS.md](METHODS.md).
 ## One-off checks (outside the workflow)
 - `polish_test/`: Dorado polish (model matched to sup@v4.3.0) vs Medaka on the 1,337 contigs carrying BUSCO hits; both gave C 68.3% (metazoa_odb10, genome mode).
 - `smed_baseline/`: BUSCO on the two *S. mediterranea* assemblies, run the same way as ours.
-- `ploidy_check/`: exploratory allele-frequency check (inconclusive).
-- `exploratory/`: 2025 notebook and QC from before the workflow (not used for results).
+- `exploratory/`: 2025 notebook, read-handling scripts and QC from before the workflow, and an inconclusive allele-frequency ploidy check (`exploratory/ploidy_check/`); none used for results.
 
 ## License
 Code is released under the MIT License ([LICENSE](LICENSE)).
