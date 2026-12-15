@@ -9,13 +9,11 @@ Genome assembly and annotation of the planarian *Girardia dorotocephala* (clonal
   <em>Girardia dorotocephala</em>, clonal line MA-C2. Photo: Sophie Willett (CC0).
 </p>
 
-1 million subsampled reads can be found at `/data/groups/wheelenj/sequencing/20250916_M009242/planaria_test_subset.fastq.gz`
-
 ## Status
 - Nuclear assembly: 1.47 Gb, 21,035 contigs, N50 131.7 kb. Submitted as WGS JCFHDI000000000.
 - Annotation: 21,116 protein-coding genes and 2,245 tRNA genes. Added to the WGS submission on 2026-10-29.
 - Mitochondrial genome: 22,455 bp, GenBank QB207629.
-- Manuscript: drafting for a GigaByte Data Release ([METHODS.md](METHODS.md)).
+- Manuscript: submitted to GigaByte as a Data Release (December 2026). Methods notes: [METHODS.md](METHODS.md).
 
 ## Workflow
 Everything runs from `snakemake/` with Snakemake on the BOSE Slurm cluster:
