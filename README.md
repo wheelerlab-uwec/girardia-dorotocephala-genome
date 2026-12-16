@@ -34,6 +34,27 @@ snakemake --profile executor/ results/annotation/ncbi/Gdor.sqn   # one target
 
 Databases (OrthoDB, OMA, eggNOG, InterProScan, Swiss-Prot names, `table2asn`) are downloaded by rules into `snakemake/resources/`, at the versions pinned in `snakemake/config.yaml`.
 
+## Figures
+The scripts in `figures/src/` draw the four manuscript figures from the small input files in `figures/src/data/`; nothing from the cluster is needed. Output (PDF and 300 dpi PNG) goes to `figures/` and is not tracked.
+
+```
+cd figures/src
+python3 fig1_workflow.py      # likewise fig2_reads_depth.py, fig3_triclad_comparison.py, fig4_mitogenome.py
+```
+
+| Figure | Script | Reads (in `figures/src/data/`) |
+|---|---|---|
+| 1, workflow | `fig1_workflow.py` | no files; the numbers are typed into the script |
+| 2, reads and depth | `fig2_reads_depth.py` | `readlen_{initial,filtered}_Non_weighted.tsv` (binned read lengths), `NanoStats_{raw,filtered}.txt`, `PB.stat` and `cutoffs` (purge_dups depth histogram and cutoffs) |
+| 3, triclad comparison | `fig3_triclad_comparison.py` | `planarian_genomes.tsv`, `busco/short_summary.*.txt` |
+| 4, mitogenome | `fig4_mitogenome.py` | `mito_features.tsv` (gene coordinates), `mito_gc_windows.tsv` (GC count per 200 bp window) |
+
+All four can be redrawn from this repository. Two inputs were derived from files that are not here, and the scripts that made them are included:
+- Figure 2 read lengths: `extract_nanoplot_hist.py`, from the NanoPlot HTML reports in `snakemake/results/qc/`.
+- Figure 4 tables: `extract_mito_tables.py`, from the annotated mitogenome (GenBank QB207629). That record is private until publication, so the sequence is not in this repository.
+
+`figstyle.py` holds the shared style. The published figures were drawn on macOS with Python 3.12.7, matplotlib 3.10.8, numpy 2.2.4, pandas 2.2.3 and the Arial font; other versions or a system without Arial will shift text slightly. The figure scripts were added after the v1.0.0 release and are not in that archive.
+
 ## Environments
 - `planaria-env` (`environment.yml`): `mamba env create`. Most rules use it.
 - `braker-env` (`snakemake/envs/braker.yaml`): BRAKER3. GeneMark-ETP is not on bioconda; the file explains how it is cloned into the env.

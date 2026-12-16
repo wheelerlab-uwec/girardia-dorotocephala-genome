@@ -1,0 +1,14 @@
+species	family	assembly	accession	released	technology	level	size_Mb	contigs	contig_N50_kb	scaffolds	scaffold_N50_kb	BUSCO_C	BUSCO_S	BUSCO_D	BUSCO_F	BUSCO_M	repeat_pct	repeat_source
+Girardia dorotocephala	Dugesiidae	Gdor MA-C2 (this study)	JCFHDI000000000	2026	Oxford Nanopore PromethION	Contig	1465.6	21035	131.7	21035	131.7	66.1	54.1	12.1	3.9	30.0	69.77	this study (RepeatMasker)
+Schmidtea mediterranea	Dugesiidae	schMedS3h1	GCA_045838265.1	2024	PacBio Sequel II; Illumina NovaSeq	Chromosome	840.2	833	9624.3	662	270168.4	70.4	65.2	5.2	2.0	27.6	66.3	Ivankovic et al. 2024, Fig. 4a source data (summed)
+Schmidtea mediterranea	Dugesiidae	ASM260089v1	GCA_002600895.1	2017	PacBio	Scaffold	773.9	1292	1121.6	481	3854.8	69.7	51.4	18.3	2.1	28.2	61.7	Grohme et al. 2018
+Schmidtea polychroa	Dugesiidae	ASM4489252v1	GCA_044892525.1	2024	PacBio Sequel II; Illumina NovaSeq	Chromosome	781.3	1154	8459.5	1012	189691.9	71.3	64.6	6.7	1.5	27.3	66.3	Ivankovic et al. 2024, Fig. 4a source data (summed)
+Schmidtea nova	Dugesiidae	ASM4489250v1	GCA_044892505.1	2024	PacBio Sequel II; Illumina NovaSeq	Chromosome	1251.4	878	3986.5	283	455730.0	68.8	63.2	5.6	1.7	29.6	67.2	Ivankovic et al. 2024, Fig. 4a source data (summed)
+Dugesia japonica	Dugesiidae	Djap assembly v1	GCA_001938525.1	2017	Illumina	Scaffold	854.2	925272	1.2	648594	1.7	36.5	28.8	7.7	26.2	37.3		unpublished assembly
+Girardia tigrina	Dugesiidae	gtig.1	GCA_001938485.1	2017	Illumina	Scaffold	1428.1	472894	5.1	255254	12.1	46.6	35.4	11.2	19.3	34.1		unpublished assembly
+Hausera hauseri	Dimarcusidae	ASM4626962v1	GCA_046269625.1	2024	Illumina	Scaffold	868.6	937207	1.0	909086	1.0	25.9	23.6	2.3	35.4	38.7		no publication
+Obrimoposthia wandeli	Uteriporidae	OW_draft_assembly	GCA_977020255.1	2025	nanopore	Contig	1350.6	6912	344.1	6912	344.1	67.9	57.8	10.2	2.1	30.0	67.9	Shin & Kim 2025, Table 1
+Sluysia triapertura	Uteriporidae	ASM4611825v1	GCA_046118255.1	2024	Illumina	Scaffold	619.2	264891	3.8	263945	3.8	46.4	44.7	1.8	16.1	37.4		no publication
+Diversibipalium multilineatum	Geoplanidae	hrDivMult2.1	GCA_984798855.1	2026	PacBio,Arima2	Chromosome	846.5	456	16230.3	190	195353.2	69.8	60.5	9.3	2.1	28.1		no publication
+Platydemus manokwari	Geoplanidae	ASM3795140v1	GCA_037951405.1	2024	Illumina	Scaffold	911.2	1990222	0.4	1989153	0.4	60.5	56.0	4.5	18.1	21.4		no publication
+Bipalium vagum	Geoplanidae	ASM3783408v1	GCA_037834085.1	2024	Illumina	Scaffold	440.8	273236	6.0	272664	6.0	65.5	58.2	7.3	6.8	27.7		no publication

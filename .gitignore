@@ -50,3 +50,9 @@ ncbi_submission/genome/*.gz
 
 # Racon 1.5.0 built from source (see README)
 racon/
+
+# redrawn figures (made by figures/src/*.py)
+figures/*.pdf
+figures/*.png
+figures/fig3_plotted_values.tsv
+__pycache__/

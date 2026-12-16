@@ -1,0 +1,30 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: metazoa_odb10 (Creation date: 2024-01-08, number of genomes: 65, number of BUSCOs: 954)
+# Summarized benchmarking in BUSCO notation for file GCA_037951405.1.fna
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:60.5%[S:56.0%,D:4.5%],F:18.1%,M:21.4%,n:954,E:38.6%	   
+	577	Complete BUSCOs (C)	(of which 223 contain internal stop codons)		   
+	534	Complete and single-copy BUSCOs (S)	   
+	43	Complete and duplicated BUSCOs (D)	   
+	173	Fragmented BUSCOs (F)			   
+	204	Missing BUSCOs (M)			   
+	954	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	1989153	Number of scaffolds
+	1990222	Number of contigs
+	911170071	Total length
+	0.004%	Percent gaps
+	337 kbp	Scaffold N50
+	339 kbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	miniprot_index: 0.18-r281
+	miniprot_align: 0.18-r281
